@@ -1,0 +1,24 @@
+name H3K27me3
+label H3K27me3
+priority 1
+defaultIsClosed 0
+
+name H2AK119Ub
+label H2AK119Ub
+priority 2
+defaultIsClosed 0
+
+name H3K27ac
+label H3K27ac
+priority 3
+defaultIsClosed 0
+
+name H3K9me3
+label H3K9me3
+priority 4
+defaultIsClosed 0
+
+name Input
+label Input (control)
+priority 5
+defaultIsClosed 0

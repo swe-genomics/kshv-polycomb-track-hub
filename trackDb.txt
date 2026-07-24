@@ -1,0 +1,351 @@
+track WT_48hpi_anti_H3K27me3
+bigDataUrl https://ndownloader.figshare.com/files/66891143?private_link=2ee5da4fc5b0c1e378ec
+shortLabel WT 48hpi H3K27me3
+longLabel wild-type - 48hpi - anti-H3K27me3
+type bigWig
+visibility full
+autoScale on
+color 204,0,0
+group H3K27me3
+priority 100
+
+track SUZ12KO_48hpi_anti_H3K27me3
+bigDataUrl https://ndownloader.figshare.com/files/66891137?private_link=2ee5da4fc5b0c1e378ec
+shortLabel SUZ12KO 48hpi H3K27me3
+longLabel SUZ12 knockout - 48hpi - anti-H3K27me3
+type bigWig
+visibility full
+autoScale on
+color 204,0,0
+group H3K27me3
+priority 101
+
+track RING1ABKO_48hpi_anti_H3K27me3
+bigDataUrl https://ndownloader.figshare.com/files/66891158?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1ABKO 48hpi H3K27me3
+longLabel RING1A/RING1B double knockout - 48hpi - anti-H3K27me3
+type bigWig
+visibility full
+autoScale on
+color 204,0,0
+group H3K27me3
+priority 102
+
+track RING1AB_SUZ12KO_48hpi_anti_H3K27me3
+bigDataUrl https://ndownloader.figshare.com/files/66891095?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_SUZ12KO 48hpi H3K27me3
+longLabel RING1A/RING1B; SUZ12 triple knockout - 48hpi - anti-H3K27me3
+type bigWig
+visibility full
+autoScale on
+color 204,0,0
+group H3K27me3
+priority 103
+
+track WT_48hpi_anti_H2AK119ub
+bigDataUrl https://ndownloader.figshare.com/files/66891122?private_link=2ee5da4fc5b0c1e378ec
+shortLabel WT 48hpi H2AK119ub
+longLabel wild-type - 48hpi - anti-H2AK119ub
+type bigWig
+visibility full
+autoScale on
+color 0,102,204
+group H2AK119Ub
+priority 204
+
+track SUZ12KO_48hpi_anti_H2AK119ub
+bigDataUrl https://ndownloader.figshare.com/files/66891176?private_link=2ee5da4fc5b0c1e378ec
+shortLabel SUZ12KO 48hpi H2AK119ub
+longLabel SUZ12 knockout - 48hpi - anti-H2AK119ub
+type bigWig
+visibility full
+autoScale on
+color 0,102,204
+group H2AK119Ub
+priority 205
+
+track RING1ABKO_48hpi_anti_H2AK119ub
+bigDataUrl https://ndownloader.figshare.com/files/66891149?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1ABKO 48hpi H2AK119ub
+longLabel RING1A/RING1B double knockout - 48hpi - anti-H2AK119ub
+type bigWig
+visibility full
+autoScale on
+color 0,102,204
+group H2AK119Ub
+priority 206
+
+track RING1AB_SUZ12KO_48hpi_anti_H2AK119ub
+bigDataUrl https://ndownloader.figshare.com/files/66891155?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_SUZ12KO 48hpi H2AK119ub
+longLabel RING1A/RING1B; SUZ12 triple knockout - 48hpi - anti-H2AK119ub
+type bigWig
+visibility full
+autoScale on
+color 0,102,204
+group H2AK119Ub
+priority 207
+
+track WT_48hpi_anti_H3K27ac
+bigDataUrl https://ndownloader.figshare.com/files/66891089?private_link=2ee5da4fc5b0c1e378ec
+shortLabel WT 48hpi H3K27ac
+longLabel wild-type - 48hpi - anti-H3K27ac
+type bigWig
+visibility full
+autoScale on
+color 0,153,76
+group H3K27ac
+priority 308
+
+track SUZ12KO_48hpi_anti_H3K27ac
+bigDataUrl https://ndownloader.figshare.com/files/66891086?private_link=2ee5da4fc5b0c1e378ec
+shortLabel SUZ12KO 48hpi H3K27ac
+longLabel SUZ12 knockout - 48hpi - anti-H3K27ac
+type bigWig
+visibility full
+autoScale on
+color 0,153,76
+group H3K27ac
+priority 309
+
+track RING1ABKO_48hpi_anti_H3K27ac
+bigDataUrl https://ndownloader.figshare.com/files/66891101?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1ABKO 48hpi H3K27ac
+longLabel RING1A/RING1B double knockout - 48hpi - anti-H3K27ac
+type bigWig
+visibility full
+autoScale on
+color 0,153,76
+group H3K27ac
+priority 310
+
+track RING1AB_SUZ12KO_48hpi_anti_H3K27ac
+bigDataUrl https://ndownloader.figshare.com/files/66891164?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_SUZ12KO 48hpi H3K27ac
+longLabel RING1A/RING1B; SUZ12 triple knockout - 48hpi - anti-H3K27ac
+type bigWig
+visibility full
+autoScale on
+color 0,153,76
+group H3K27ac
+priority 311
+
+track WT_7dpi_anti_H3K9me3
+bigDataUrl https://ndownloader.figshare.com/files/66891170?private_link=2ee5da4fc5b0c1e378ec
+shortLabel WT 7dpi H3K9me3
+longLabel wild-type - 7dpi - anti-H3K9me3
+type bigWig
+visibility full
+autoScale on
+color 128,0,128
+group H3K9me3
+priority 412
+
+track SUZ12KO_7dpi_anti_H3K9me3
+bigDataUrl https://ndownloader.figshare.com/files/66891146?private_link=2ee5da4fc5b0c1e378ec
+shortLabel SUZ12KO 7dpi H3K9me3
+longLabel SUZ12 knockout - 7dpi - anti-H3K9me3
+type bigWig
+visibility full
+autoScale on
+color 128,0,128
+group H3K9me3
+priority 413
+
+track RING1ABKO_7dpi_anti_H3K9me3
+bigDataUrl https://ndownloader.figshare.com/files/66891179?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1ABKO 7dpi H3K9me3
+longLabel RING1A/RING1B double knockout - 7dpi - anti-H3K9me3
+type bigWig
+visibility full
+autoScale on
+color 128,0,128
+group H3K9me3
+priority 414
+
+track RING1AB_SUZ12KO_7dpi_anti_H3K9me3
+bigDataUrl https://ndownloader.figshare.com/files/66891194?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_SUZ12KO 7dpi H3K9me3
+longLabel RING1A/RING1B; SUZ12 triple knockout - 7dpi - anti-H3K9me3
+type bigWig
+visibility full
+autoScale on
+color 128,0,128
+group H3K9me3
+priority 415
+
+track TASORKO_10dpi_anti_H3K9me3
+bigDataUrl https://ndownloader.figshare.com/files/66891098?private_link=2ee5da4fc5b0c1e378ec
+shortLabel TASORKO 10dpi H3K9me3
+longLabel TASOR knockout - 10dpi - anti-H3K9me3
+type bigWig
+visibility full
+autoScale on
+color 128,0,128
+group H3K9me3
+priority 416
+
+track SUZ12_TASORKO_7dpi_anti_H3K9me3
+bigDataUrl https://ndownloader.figshare.com/files/66891212?private_link=2ee5da4fc5b0c1e378ec
+shortLabel SUZ12_TASORKO 7dpi H3K9me3
+longLabel SUZ12; TASOR double knockout - 7dpi - anti-H3K9me3
+type bigWig
+visibility full
+autoScale on
+color 128,0,128
+group H3K9me3
+priority 417
+
+track RING1AB_TASORKO_7dpi_anti_H3K9me3
+bigDataUrl https://ndownloader.figshare.com/files/66891206?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_TASORKO 7dpi H3K9me3
+longLabel RING1A/RING1B; TASOR triple knockout - 7dpi - anti-H3K9me3
+type bigWig
+visibility full
+autoScale on
+color 128,0,128
+group H3K9me3
+priority 418
+
+track RING1AB_SUZ12_TASORKO_7dpi_anti_H3K9me3
+bigDataUrl https://ndownloader.figshare.com/files/66891215?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_SUZ12_TASORKO 7dpi H3K9me3
+longLabel RING1A/RING1B; SUZ12; TASOR quadruple knockout - 7dpi - anti-H3K9me3
+type bigWig
+visibility full
+autoScale on
+color 128,0,128
+group H3K9me3
+priority 419
+
+track WT_7dpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891134?private_link=2ee5da4fc5b0c1e378ec
+shortLabel WT 7dpi input (no antibody / whole-cell extract control)
+longLabel wild-type - 7dpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 520
+
+track WT_48hpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891161?private_link=2ee5da4fc5b0c1e378ec
+shortLabel WT 48hpi input (no antibody / whole-cell extract control)
+longLabel wild-type - 48hpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 521
+
+track SUZ12KO_48hpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891152?private_link=2ee5da4fc5b0c1e378ec
+shortLabel SUZ12KO 48hpi input (no antibody / whole-cell extract control)
+longLabel SUZ12 knockout - 48hpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 522
+
+track SUZ12KO_7dpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891182?private_link=2ee5da4fc5b0c1e378ec
+shortLabel SUZ12KO 7dpi input (no antibody / whole-cell extract control)
+longLabel SUZ12 knockout - 7dpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 523
+
+track RING1ABKO_48hpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891173?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1ABKO 48hpi input (no antibody / whole-cell extract control)
+longLabel RING1A/RING1B double knockout - 48hpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 524
+
+track RING1ABKO_7dpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891197?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1ABKO 7dpi input (no antibody / whole-cell extract control)
+longLabel RING1A/RING1B double knockout - 7dpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 525
+
+track RING1AB_SUZ12KO_7dpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891191?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_SUZ12KO 7dpi input (no antibody / whole-cell extract control)
+longLabel RING1A/RING1B; SUZ12 triple knockout - 7dpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 526
+
+track RING1AB_SUZ12KO_48hpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891167?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_SUZ12KO 48hpi input (no antibody / whole-cell extract control)
+longLabel RING1A/RING1B; SUZ12 triple knockout - 48hpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 527
+
+track TASORKO_10dpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891200?private_link=2ee5da4fc5b0c1e378ec
+shortLabel TASORKO 10dpi input (no antibody / whole-cell extract control)
+longLabel TASOR knockout - 10dpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 528
+
+track SUZ12_TASORKO_7dpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891203?private_link=2ee5da4fc5b0c1e378ec
+shortLabel SUZ12_TASORKO 7dpi input (no antibody / whole-cell extract control)
+longLabel SUZ12; TASOR double knockout - 7dpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 529
+
+track RING1AB_TASORKO_7dpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891218?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_TASORKO 7dpi input (no antibody / whole-cell extract control)
+longLabel RING1A/RING1B; TASOR triple knockout - 7dpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 530
+
+track RING1AB_SUZ12_TASORKO_7dpi_input__no_antibody___whole_cell_extract_control_
+bigDataUrl https://ndownloader.figshare.com/files/66891209?private_link=2ee5da4fc5b0c1e378ec
+shortLabel RING1AB_SUZ12_TASORKO 7dpi input (no antibody / whole-cell extract control)
+longLabel RING1A/RING1B; SUZ12; TASOR quadruple knockout - 7dpi - input (no antibody / whole-cell extract control)
+type bigWig
+visibility full
+autoScale on
+color 150,150,150
+group Input
+priority 531

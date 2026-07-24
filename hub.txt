@@ -1,0 +1,5 @@
+hub kshv_polycomb_chipseq
+shortLabel KSHV Polycomb/HUSH ChIP-seq
+longLabel Polycomb (PRC1/PRC2) and HUSH (TASOR) ChIP-seq in HAP1 cells during de novo KSHV infection
+genomesFile genomes.txt
+email simon.weissmann@leibniz-liv.de
